@@ -29,10 +29,9 @@ jobs:
       - name: Display Git version
         run: git --version
       - name: Shellcheck
-        shell: bash
-        run: |
-          shellcheck --version
-          shellcheck inter-git-diff.sh
+        uses: berquerant/reusable-workflows/actions/shellcheck@v0.10.1
+        with:
+          files: inter-git-diff.sh
       - name: Test
         run: test/exec.sh
         env:
