@@ -29,7 +29,7 @@ jobs:
       - name: Display Git version
         run: git --version
       - name: Shellcheck
-        uses: berquerant/reusable-workflows/actions/shellcheck@v0.10.1
+        uses: berquerant/reusable-workflows/actions/shellcheck@v0.10.2
         with:
           files: inter-git-diff.sh
       - name: Test
